@@ -5,21 +5,21 @@
 
 # CUVIS.AI RTSAM2
 
-This repository provides real-time SAM2 / EfficientTAM streaming tracking as a cuvis.ai plugin,
+This repository provides real-time SAM2 / EfficientTAM streaming tracking as a CUVIS.AI plugin,
 enabling prompt-seeded object tracking pipelines that process one frame per step. It is a fork of
 [robrosinc/REALTIME_SAM2](https://github.com/robrosinc/REALTIME_SAM2) (which vendors Meta's SAM2
-and EfficientTAM) and is maintained by Cubert GmbH as part of the cuvis.ai ecosystem.
+and EfficientTAM) and is maintained by Cubert GmbH as part of the CUVIS.AI ecosystem.
 
 ## Platform
 
-cuvis.ai is split across multiple repositories:
+CUVIS.AI is split across multiple repositories:
 
 | Repository | Role |
 |---|---|
 | [cuvis-ai-core](https://github.com/cubert-hyperspectral/cuvis-ai-core) | Framework — base `Node` class, pipeline orchestration, services, and plugin system |
 | [cuvis-ai-schemas](https://github.com/cubert-hyperspectral/cuvis-ai-schemas) | Shared schema definitions and generated types |
 | [cuvis-ai](https://github.com/cubert-hyperspectral/cuvis-ai) | Node catalog and end-user pipeline examples |
-| **cuvis-ai-rtsam2** (this repo) | RTSAM2 plugin — cuvis.ai nodes for real-time prompt-seeded tracking |
+| **cuvis-ai-rtsam2** (this repo) | RTSAM2 plugin — CUVIS.AI nodes for real-time prompt-seeded tracking |
 
 ## Nodes
 
@@ -76,7 +76,7 @@ cd cuvis-ai-rtsam2
 uv sync --extra dev
 ```
 
-For cuvis.ai usage, see the RTSAM2 mask-propagation pipelines in
+For CUVIS.AI usage, see the RTSAM2 mask-propagation pipelines in
 [cuvis-ai](https://github.com/cubert-hyperspectral/cuvis-ai) under
 `cuvis_ai/configs/pipeline/rtsam2/`.
 
