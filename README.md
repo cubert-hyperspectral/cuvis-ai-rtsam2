@@ -16,10 +16,10 @@ CUVIS.AI is split across multiple repositories:
 
 | Repository | Role |
 |---|---|
-| [cuvis-ai-core](https://github.com/cubert-hyperspectral/cuvis-ai-core) | Framework — base `Node` class, pipeline orchestration, services, and plugin system |
-| [cuvis-ai-schemas](https://github.com/cubert-hyperspectral/cuvis-ai-schemas) | Shared schema definitions and generated types |
-| [cuvis-ai](https://github.com/cubert-hyperspectral/cuvis-ai) | Node catalog and end-user pipeline examples |
-| **cuvis-ai-rtsam2** (this repo) | RTSAM2 plugin — CUVIS.AI nodes for real-time prompt-seeded tracking |
+| [`cuvis-ai-core`](https://github.com/cubert-hyperspectral/cuvis-ai-core) | Framework — base `Node` class, pipeline orchestration, services, and plugin system |
+| [`cuvis-ai-schemas`](https://github.com/cubert-hyperspectral/cuvis-ai-schemas) | Shared schema definitions and generated types |
+| [`cuvis-ai`](https://github.com/cubert-hyperspectral/cuvis-ai) | Node catalog and end-user pipeline examples |
+| **`cuvis-ai-rtsam2`** (this repo) | RTSAM2 plugin — CUVIS.AI nodes for real-time prompt-seeded tracking |
 
 ## Nodes
 
@@ -50,7 +50,7 @@ Supported `model_type` values: `efficienttam` (alias for `efficienttam_s`),
 
 ## Checkpoints
 
-EfficientTAM weights are resolved through cuvis-ai-core's weight registry from the
+EfficientTAM weights are resolved through `cuvis-ai-core`'s weight registry from the
 [`cubert-gmbh/efficient-track-anything`](https://huggingface.co/cubert-gmbh/efficient-track-anything)
 mirror (public, commit-pinned, sha256-verified). The nodes never download at runtime: provision
 the variant you use once into the shared model cache, and the sandboxed runtime resolves it
@@ -77,7 +77,7 @@ uv sync --extra dev
 ```
 
 For CUVIS.AI usage, see the RTSAM2 mask-propagation pipelines in
-[cuvis-ai](https://github.com/cubert-hyperspectral/cuvis-ai) under
+[`cuvis-ai`](https://github.com/cubert-hyperspectral/cuvis-ai) under
 `cuvis_ai/configs/pipeline/rtsam2/`.
 
 ## Plugin manifest
@@ -116,7 +116,7 @@ uv run python -c "from cuvis_ai_core.utils.node_registry import NodeRegistry; r 
 ## Upstream demos
 
 The upstream gradio demo apps (`notebooks/tam_app.py`, `notebooks/sam_app.py`) are not
-installable alongside this plugin: gradio 4.44 pins `pillow<11` while cuvis-ai-core requires
+installable alongside this plugin: gradio 4.44 pins `pillow<11` while `cuvis-ai-core` requires
 `pillow>=12.2`. Run them in a separate environment built from upstream's own requirements (see
 [README_original.md](README_original.md)). The `notebooks` extra ships headless OpenCV; demos
 expecting GUI OpenCV features are best-effort.
