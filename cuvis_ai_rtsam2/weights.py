@@ -3,7 +3,7 @@
 Side-effect free on purpose: this module only declares. ``cuvis_ai_rtsam2/__init__``
 registers the tuple with cuvis-ai-core's ``ModelWeights`` at import, and cuvis-ai's
 ``emit_metadata`` projects it into the plugin manifest's ``weights:`` block, so
-CuvisNEXT and the installer know what to provision without importing the plugin.
+CUVIS.NEXT and the installer know what to provision without importing the plugin.
 
 The four EfficientTAM variants are the rows a pipeline's ``model_type`` picks
 (``efficienttam`` is the alias of the default, ``efficienttam_s``). The SAM 2.1

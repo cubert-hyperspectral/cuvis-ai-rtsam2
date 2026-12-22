@@ -4,7 +4,7 @@
 
 - **What:** Accept a new or edited label map on any frame while tracking (add/edit objects
   mid-stream) instead of the current prompt-once-then-raise behavior.
-- **Why:** Interactive host sessions (CuvisNEXT view pipelines) want to add or correct objects
+- **Why:** Interactive host sessions (CUVIS.NEXT view pipelines) want to add or correct objects
   without restarting the stream; `SAM3MaskPropagation` already supports this.
 - **Where to start:** rtsam2 injection lives in
   `cuvis_ai_rtsam2/node/_rtsam2_tracker_base.py::_add_mask_prompt` (writes
