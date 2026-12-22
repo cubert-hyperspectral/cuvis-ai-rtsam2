@@ -30,6 +30,10 @@ notes: |
          print("frame 0") is removed (it would spam every per-click re-seed
          from RTSAM2PointExpansion; process-global stdout redirection is not
          an option in the threaded gRPC server).
+  - sam2/utils/transforms.py and efficient_track_anything/utils/transforms.py:
+    torch.jit.script(nn.Sequential(...)) is a plain nn.Sequential(...), because
+    torch 2.16 has no torch.jit.script; re-apply after every upstream sync.
+    tests/cuvis_ai_rtsam2/test_image_transforms.py fails without it.
   - Benign upstream quirk (do NOT "fix"): efficienttam add_new_prompts always
     consolidates with new_input=True, so with the default object_of_interest=-1
     a caller using new_input=False semantics still gets an empty junk entry
