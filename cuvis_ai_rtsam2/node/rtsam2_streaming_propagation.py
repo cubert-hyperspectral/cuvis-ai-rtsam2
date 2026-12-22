@@ -1,4 +1,4 @@
-"""Streaming RTSAM2 propagation nodes for cuvis.ai pipelines."""
+"""Streaming RTSAM2 propagation nodes for CUVIS.AI pipelines."""
 
 from __future__ import annotations
 

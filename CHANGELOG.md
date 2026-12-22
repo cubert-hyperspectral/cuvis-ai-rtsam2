@@ -4,7 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+- The image transforms of the two vendored trees (`sam2/utils/transforms.py`, `efficient_track_anything/utils/transforms.py`) are plain modules instead of TorchScript, which torch 2.16 no longer has. No node uses them: the nodes of 0.5.0 already run on torch 2.16.
+- Security: the locked environment moves docutils, filelock, aiohttp, certifi, fsspec, gitpython, hydra-core, msgpack, multidict, pillow, pytorch-lightning and urllib3 to releases without known advisories. The CI audit ignores CVE-2026-137940 (pillow, ImageMath), which has no fixed release yet, and GHSA-xmj3-9gf7-h52w (setuptools), which torch 2.11 holds back.
 - The README banner follows the reader's light or dark theme, and the README writes the product name as CUVIS.AI.
+- The docstrings, the package description and `TODOS.md` write the product names as CUVIS.AI and CUVIS.NEXT.
 
 ## 0.5.0 - 2026-09-07
 

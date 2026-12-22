@@ -1,4 +1,4 @@
-"""cuvis_ai_rtsam2: realtime SAM2 wrapper and cuvis.ai plugin package.
+"""cuvis_ai_rtsam2: realtime SAM2 wrapper and CUVIS.AI plugin package.
 
 Importing the package registers the plugin's weight declarations
 (:mod:`cuvis_ai_rtsam2.weights`) with cuvis-ai-core's model-weight registry, so the
@@ -19,7 +19,7 @@ ModelWeights.register(PLUGIN_NAME, WEIGHTS)
 
 
 def register_all_nodes() -> int:
-    """Register all cuvis_ai_rtsam2 nodes in the cuvis.ai NodeRegistry."""
+    """Register all cuvis_ai_rtsam2 nodes in the CUVIS.AI NodeRegistry."""
     from cuvis_ai_core.utils.node_registry import NodeRegistry
 
     registry = NodeRegistry()
